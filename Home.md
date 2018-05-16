@@ -12,7 +12,15 @@ This Github project contains this Wiki as well as Blueprint coding examples for 
 ### Brief Kafka Overview
 From the [Kafka](https://kafka.apache.org/) website - "Kafka® is used for building real-time data pipelines and streaming apps. It is horizontally scalable, fault-tolerant, wicked fast, and runs in production in thousands of companies."
 
-Clients read or write to streams by identifying the stream by topic. Clients also reside in one or more partitions and are grouped into user groups. Clients that create messages on a topic/stream are called producers and clients that access or subscribe to topics are called consumers. 
+Clients read or write to streams by identifying the stream by topic. Clients also reside in one or more partitions and are grouped into consumer groups. Clients that create messages on a topic/stream are called producers and clients that access or subscribe to topics are called consumers. For more detail, refer to the Kafka website. 
+
+### What the Kafka Plugin is and isn't
+* The plugin wraps **some** of the Librdkafka API's. 
+* The focus in this version is on the streaming API. It does not implement messaging.
+* It doesn't wrap API's related to partition management. 
+* The consumer API that is wrapped is the high-level KafkaConsumer class. 
+* The low-level Consumer class has not been wrapped at this stage. 
+
 
 
 
