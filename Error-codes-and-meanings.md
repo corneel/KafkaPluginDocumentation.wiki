@@ -7,9 +7,13 @@ Error codes and descriptions are implemented by exposing the Librdkafka codes an
 ***
 `enum ErrorCode {
 	/* Internal errors to rdkafka: */
+
 	/** Begin internal error codes */
+
 	ERR__BEGIN = -200,
+
 	/** Received message is incorrect */
+
 	ERR__BAD_MSG = -199,
 	/** Bad/unknown compression */
 	ERR__BAD_COMPRESSION = -198,
