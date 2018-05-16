@@ -8,3 +8,11 @@ At this stage he plugin has been tested with a Kafka broker running with ZooKeep
 
 ## Project Contents
 This Github project contains this Wiki as well as Blueprint coding examples for Kafka Plugin. 
+
+### Brief Kafka Overview
+From the [Kafka](https://kafka.apache.org/) website - "Kafka® is used for building real-time data pipelines and streaming apps. It is horizontally scalable, fault-tolerant, wicked fast, and runs in production in thousands of companies."
+
+Clients read or write to streams by identifying the stream by topic. Clients also reside in one or more partitions and are grouped into user groups. Clients that create messages on a topic/stream are called producers and clients that access or subscribe to topics are called consumers. 
+
+
+
