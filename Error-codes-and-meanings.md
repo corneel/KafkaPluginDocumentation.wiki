@@ -208,7 +208,7 @@ enum ErrorCode {
 	*  currently assigned to its transactional id */
 	ERR_INVALID_PRODUCER_ID_MAPPING = 49,
 	/** Transaction timeout is larger than the maximum
-	*  value allowed by the broker''s max.transaction.timeout.ms */
+	*  value allowed by the broker's max.transaction.timeout.ms */
 	ERR_INVALID_TRANSACTION_TIMEOUT = 50,
 	/** Producer attempted to update a transaction while another
 	*  concurrent operation on the same transaction was ongoing */
