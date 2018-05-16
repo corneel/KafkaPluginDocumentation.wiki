@@ -24,8 +24,8 @@ Clients read or write to streams by identifying the stream by topic. Clients als
 * The C++ interface is not public at this stage. 
 * Callbacks are only "virtually" implemented in order to provide a low-level Blueprint event interface. The reason for this is that the KafkaConsumer class does not implement callbacks at this stage. 
 
-[API Levels](https://github.com/corneel/KafkaPluginDocumentation/wiki/API-Levels)
-
+### [API Levels](https://github.com/corneel/KafkaPluginDocumentation/wiki/API-Levels)
+### [Error codes and their meanings](https://github.com/corneel/KafkaPluginDocumentation/wiki/Error-codes-and-meanings)
 
 
  
