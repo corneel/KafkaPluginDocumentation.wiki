@@ -15,7 +15,8 @@ Configuration works by providing an Unreal TMap (Name, Value pairs) as one of th
 Just like the Librdkafka implementation, Topic configuration options are expected to be prefixed with the letters, "topic."
 The code will look for this prefix and strip it off before seeding the Topic object with the configuration options. See the specific API documentation for more detail. 
 
-Error codes and descriptions are implemented by exposing the Librdkafka codes and descriptions. As per the documentation that can be found in the Librdkafka C++ interface header file (https://github.com/edenhill/librdkafka/blob/master/src-cpp/rdkafkacpp.h), the error codes and their meanings are listed here below:
+### Low-level API functions
+You can choose to use the low-level API functions
 
 
 
