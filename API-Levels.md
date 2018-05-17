@@ -1,3 +1,6 @@
+* **[Home](https://github.com/corneel/KafkaPluginDocumentation/wiki)**
+* **[Error codes and their meanings](https://github.com/corneel/KafkaPluginDocumentation/wiki/Error-codes-and-meanings)**
+
 ## API Levels
 The plugin provides different levels of abstraction
 
