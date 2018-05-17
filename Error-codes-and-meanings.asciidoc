@@ -101,8 +101,9 @@ ERR__UNDERFLOW = -155
 
 End internal error codes
 ERR__END = -100
-
- Kafka broker errors :
+----
+Kafka broker errors
+----
 Unknown broker error
 ERR_UNKNOWN = -1
 Success
