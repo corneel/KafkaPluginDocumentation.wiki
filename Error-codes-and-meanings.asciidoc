@@ -102,7 +102,7 @@ ERR__UNDERFLOW = -155
 End internal error codes
 ERR__END = -100
 ----
-Kafka broker errors
+###Kafka broker errors
 ----
 Unknown broker error
 ERR_UNKNOWN = -1
@@ -204,18 +204,14 @@ Producer attempted an operation with an old epoch
 ERR_INVALID_PRODUCER_EPOCH = 47
 Producer attempted a transactional operation in an invalid state
 ERR_INVALID_TXN_STATE = 48
-Producer attempted to use a producer id which is not
-currently assigned to its transactional id
+Producer attempted to use a producer id which is not currently assigned to its transactional id
 ERR_INVALID_PRODUCER_ID_MAPPING = 49
-Transaction timeout is larger than the maximum
-value allowed by the broker s max.transaction.timeout.ms
+Transaction timeout is larger than the maximum value allowed by the broker s max.transaction.timeout.ms
 ERR_INVALID_TRANSACTION_TIMEOUT = 50
-Producer attempted to update a transaction while another
-concurrent operation on the same transaction was ongoing
+Producer attempted to update a transaction while another concurrent operation on the same transaction was ongoing
 ERR_CONCURRENT_TRANSACTIONS = 51
 Indicates that the transaction coordinator sending a
-WriteTxnMarker is no longer the current coordinator for a
-given producer
+Write Txn Marker is no longer the current coordinator for a given producer
 ERR_TRANSACTION_COORDINATOR_FENCED = 52
 Transactional Id authorization failed
 ERR_TRANSACTIONAL_ID_AUTHORIZATION_FAILED = 53
@@ -223,6 +219,4 @@ Security features are disabled
 ERR_SECURITY_DISABLED = 54
 Operation not attempted
 ERR_OPERATION_NOT_ATTEMPTED = 55
-
-
 ----
