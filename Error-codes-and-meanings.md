@@ -6,6 +6,6 @@ Error codes and descriptions are implemented by exposing the Librdkafka codes an
 
 | Error         | Code          | Description | 
 | ------------- |:-------------:|:------------| 
-| ERR__BEGIN |-200 | Received message is incorrect |
-| col 2 is      | centered      |   
-| zebra stripes | are neat      | 
+| BEGIN | -200 |
+Received message is incorrect  |
+
