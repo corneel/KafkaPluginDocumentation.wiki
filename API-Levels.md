@@ -19,8 +19,8 @@ You can choose to use the low-level API functions. These functions allow parts o
 
 #### Common Initialization
 When using the low-level API, the first function should always be **MakeDriver**. 
-1. **MakeDriver** will create a new driver object and pass that to the caller. 
-2. The object created by MakeDriver should be case to a UKafkaDriver. 
+* **MakeDriver** will create a new driver object and pass that to the caller. 
+* The object created by MakeDriver should be case to a UKafkaDriver. 
 
 
 
