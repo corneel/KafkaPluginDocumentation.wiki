@@ -1,4 +1,3 @@
-# Unreal Engine Kafka Plugin Wiki
 Copyright (c) 2018
 
 ## Contents
