@@ -14,6 +14,11 @@ Just like the Librdkafka implementation, Topic configuration options are expecte
 ### High-level API
 The high-level API is for the Unreal developer that knows very little about Kafka and just want to produce (publish) a set (array) of messages to a specific topic, or consume (subscribe/read) all messages from a topic. All API's needed to achieve these two tasks are wrapped and exposed as two Blueprint functions - **KafkaProduceAll** and **KafkaConsumeAll**.
 
+The **KafkaProduceAll** function will use as input:
+* The Topic name that we want to produce messages to.
+* An TArray of FStrings that should contain the contents of the messages we want to produce.
+* The TMap object with the configuration options that we want to use. 
+
 ### Low-level API functions
 You can choose to use the low-level API functions. These functions allow parts of the consume or produce processes to be controlled. 
 
