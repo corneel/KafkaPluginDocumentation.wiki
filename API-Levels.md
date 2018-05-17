@@ -24,7 +24,6 @@ The **KafkaConsumeAll** function will use as input:
 * The TMap object with the configuration options that we want to use.
 * The function will output a TMap of FString that will contain the message that was retrieved.
 
-
 ### Low-level API functions
 You can choose to use the low-level API functions. These functions allow parts of the consume or produce processes to be controlled. 
 
