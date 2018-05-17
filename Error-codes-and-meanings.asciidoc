@@ -4,7 +4,7 @@ Copyright (c) 2018
 ## Error codes
 Error codes and descriptions are implemented by exposing the Librdkafka codes and descriptions. As per the documentation that can be found in the Librdkafka C++ interface header file (https://github.com/edenhill/librdkafka/blob/master/src-cpp/rdkafkacpp.h), the error codes and their meanings are listed here below:
 
-----
+
 Begin internal error codes
 ERR__BEGIN = -200
 Received message is incorrect
@@ -101,9 +101,9 @@ ERR__UNDERFLOW = -155
 
 End internal error codes
 ERR__END = -100
-----
+
 ###Kafka broker errors
-----
+
 Unknown broker error
 ERR_UNKNOWN = -1
 Success
@@ -219,4 +219,3 @@ Security features are disabled
 ERR_SECURITY_DISABLED = 54
 Operation not attempted
 ERR_OPERATION_NOT_ATTEMPTED = 55
-----
