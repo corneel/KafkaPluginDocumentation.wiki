@@ -1,4 +1,3 @@
-# Unreal Engine Kafka Plugin Wiki
 Copyright (c) 2018
 
 * **[Home](https://github.com/corneel/KafkaPluginDocumentation/wiki/Unreal-Engine-Kafka-Plugin-Wiki)**
