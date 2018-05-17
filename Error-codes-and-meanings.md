@@ -55,6 +55,7 @@ Error codes and descriptions are implemented by exposing the Librdkafka codes an
 | UNDERFLOW | -155 | Read underflow |
 
 ###Kafka Broker Errors
+
 | Error         | Code          | Description | 
 | ------------- |:-------------:|:------------| 
 | ERR_UNKNOWN | -1 | Unknown broker error |
