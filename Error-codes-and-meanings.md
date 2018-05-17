@@ -6,6 +6,7 @@ Error codes and descriptions are implemented by exposing the Librdkafka codes an
 
 ###Internal Errorcodes
 
+
 | Error         | Code          | Description | 
 | ------------- |:-------------:|:------------| 
 | BAD_MSG | -199 | Received message is incorrect |
