@@ -1,14 +1,14 @@
 Copyright (c) 2018
 
-## Contents
-* **[API Levels](https://github.com/corneel/KafkaPluginDocumentation/wiki/API-Levels)**
-* **[Error codes and their meanings](https://github.com/corneel/KafkaPluginDocumentation/wiki/Error-codes-and-meanings)**
-***
 ## Overview
 The Unreal Engine Kafka Plugin is a product by Augmented Enterprise. It is available on the Unreal Engine Marketplace. The plugin makes use of the [Librdkafka](https://github.com/edenhill/librdkafka) C/C++ library provided by [Magnus Edenhill](https://github.com/edenhill). However, it is not just a simple wrapper but a product that can be used for serious messaging work in Unreal engine. To that end the plugin provides various layers of abstraction that will fit just about any messaging requirement in a gaming scenario. 
 
 At this stage he plugin has been tested with a Kafka broker running with ZooKeeper. Multiple brokers can also be used. 
 
+## Contents
+* **[API Levels](https://github.com/corneel/KafkaPluginDocumentation/wiki/API-Levels)**
+* **[Error codes and their meanings](https://github.com/corneel/KafkaPluginDocumentation/wiki/Error-codes-and-meanings)**
+***
 ## Project Contents
 This Github project contains this Wiki as well as Blueprint coding examples for Kafka Plugin. 
 
