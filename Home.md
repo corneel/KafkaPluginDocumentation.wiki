@@ -9,10 +9,8 @@ At this stage he plugin has been tested with a Kafka broker running with ZooKeep
 * **[API Levels](https://github.com/corneel/KafkaPluginDocumentation/wiki/API-Levels)**
 * **[Error codes and their meanings](https://github.com/corneel/KafkaPluginDocumentation/wiki/Error-codes-and-meanings)**
 ***
-## Project Contents
-This Github project contains this Wiki as well as Blueprint coding examples for Kafka Plugin. 
 
-### Brief Kafka Overview
+## Brief Kafka Overview
 From the [Kafka](https://kafka.apache.org/) website - "_Kafka® is used for building real-time data pipelines and streaming apps. It is horizontally scalable, fault-tolerant, wicked fast, and runs in production in thousands of companies._"
 
 Clients read or write to streams by identifying the stream by topic. Clients also reside in one or more partitions and are grouped into consumer groups. Clients that create messages on a topic/stream are called producers and clients that access or subscribe to topics are called consumers. For more detail, refer to the Kafka website. 
