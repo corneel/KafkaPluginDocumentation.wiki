@@ -31,6 +31,7 @@ Each request consists of:
 The Kafka actor makes all this easy by displaying it on the screen while it is running. 
 
 Here is an easier way to visualize what a request looks like:
+
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaActorRequestStructure.PNG)
 
 2. Run on Begin Play: Whether the actor should immediately start running when the game is started. If this value is set as false, the actor will initialize but won't run. The actor can then be triggered from the main level blueprint as shown here.
