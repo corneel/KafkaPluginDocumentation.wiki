@@ -11,6 +11,7 @@ The plugin provides or facilitates different levels or methods of use.
 1. The KafkaPluginActor is a quick way to get introduced to Kafka processing. 
 2. The KafkaBlueprint class contains examples of how to implement various forms of Kafka access. 
 3. The Kafka plugin Blueprint API, will be documented here to some level of detail. However, it is worthwhile to review the code in the blueprint class to see how to use the API calls. 
+* The API provides a flexible approach. There is a high-level API that does everything in one blueprint node. There is also a lower level API that allows for more flexible programming. 
 
 ## Configuration
 Configuration works by providing an Unreal TMap (Name, Value pairs) as one of the arguments into the functions. The format of configuration options remains the same. Global options follow the pattern as documented on the Librdkafka website: https://github.com/edenhill/librdkafka/blob/master/CONFIGURATION.md
@@ -61,6 +62,15 @@ The **KafkaProduceAll** function will use as input:
 * An TArray of FStrings that should contain the contents of the messages we want to produce.
 * The TMap object with the configuration options that we want to use. 
 
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ProduceAll.PNG)
+
+The **ProduceAll** node requires a couple of inputs. These inputs are the same the Kafka Actor requires. A great way to get started is to create a variable of type KafkaPluginRequestStructure. Drag the variable onto the blueprint, select Set. Then right click both blue dots and select "Split". 
+
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/RequestVariable.PNG)
+
+The request structure will need input from other types of variables. Some of those can be hard-coded in the structure. The best way to create these variables is to right-click the input nodes and select Promote to Variable. Here is an example of invoking **ProduceAll* with a request structure. 
+
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ExampleProduceAllBlueprint.PNG)
 
 
 The **KafkaConsumeAll** function will use as input:
