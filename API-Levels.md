@@ -26,7 +26,12 @@ Each request consists of:
 * Topic: This is the stream that Kafka will use to produce or consume messages.
 * Configuration: Kafka configuration.These are name/value pairs that are configured exactly like in Librdkafka ( https://github.com/edenhill/librdkafka/blob/master/CONFIGURATION.md )
 * Contents: Should contain the messages that you want to produce, or will contain the messages that you want to consume.
+* Last Errorcode & last event code will contain information about the request once it has completed.
+* Success will show you whether the request was a success. 
+The Kafka actor makes all this easy by displaying it on the screen while it is running. 
+2. Run on Begin Play: Whether the actor should immediately start running when the game is started. If this value is set as false, the actor will initialize but won't run. The actor can then be triggered from the main level blueprint as shown here.
 
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/TriggerKafkaActor.PNG)
 
 ## High-level API
 The high-level API is for the Unreal developer that knows very little about Kafka and just want to produce (publish) a set (array) of messages to a specific topic, or consume (subscribe/read) all messages from a topic. All API's needed to achieve these two tasks are wrapped and exposed as two Blueprint functions - **KafkaProduceAll** and **KafkaConsumeAll**.
