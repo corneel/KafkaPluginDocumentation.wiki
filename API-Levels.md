@@ -6,7 +6,7 @@ Copyright (c) 2018
 ## API Levels
 The plugin provides or facilitates different levels or methods of use. 
 
-![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/PluginResources.PNG)
+<img src="https://github.com/corneel/KafkaPluginDocumentation/blob/master/PluginResources.PNG" width="1400">
 
 1. The KafkaPluginActor is a quick way to get introduced to Kafka processing. 
 2. The KafkaBlueprint class contains examples of how to implement various forms of Kafka access. 
