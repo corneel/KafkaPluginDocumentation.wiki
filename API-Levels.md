@@ -70,7 +70,7 @@ The **ProduceAll** node requires a couple of inputs. These inputs are the same t
 
 The request structure will need input from other types of variables. Some of those can be hard-coded in the structure. The best way to create these variables is to right-click the input nodes and select Promote to Variable. Here is an example of invoking **ProduceAll* with a request structure. 
 
-<a href="url"><img src="https://github.com/corneel/KafkaPluginDocumentation/blob/master/ExampleProduceAllBlueprint.PNG" align="left" width="1400" ></a>
+![very good|1400x500,100%](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ExampleProduceAllBlueprint.PNG)
 
 The **KafkaConsumeAll** function will use as input:
 * The Topic name that we want to consume messages from.
