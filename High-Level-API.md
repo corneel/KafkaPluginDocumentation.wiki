@@ -10,6 +10,7 @@ how to do it:
 ***
 
 The **KafkaProduceAll** function will use as input:
+* The object variable that holds the pointer to the Blueprint class we created in the previous section.
 * The Topic name that we want to produce messages to.
 * An TArray of FStrings that should contain the contents of the messages we want to produce.
 * The TMap object with the configuration options that we want to use. 
