@@ -1,14 +1,3 @@
-Copyright (c) 2018
-
-1. **[Home](https://github.com/corneel/KafkaPluginDocumentation/wiki/Unreal-Engine-Kafka-Plugin-Wiki)**
-2. **[Error codes and their meanings](https://github.com/corneel/KafkaPluginDocumentation/wiki/Error-codes-and-meanings)**
-3. **[Usage Levels](https://github.com/corneel/KafkaPluginDocumentation/wiki/API-Levels)**
-* **[Using the Plugin Actor](https://github.com/corneel/KafkaPluginDocumentation/wiki/KafkaActor)**
-* **[Using the Blueprint Class](https://github.com/corneel/KafkaPluginDocumentation/wiki/BlueprintClass)**
-* **[Using the High-level API](https://github.com/corneel/KafkaPluginDocumentation/wiki/HighLevel)**
-* **[Using the Low-level API](https://github.com/corneel/KafkaPluginDocumentation/wiki/LowLevel)**
-***
-## Kafka Plugin Actor
 The easiest way to get started is to drag a Kafka Plugin Actor into the scene. 
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaPluginActor.PNG)
