@@ -8,6 +8,7 @@ how to do it:
 </pre>
 [Configuration](https://github.com/corneel/KafkaPluginDocumentation/wiki/API-Levels#common-initialization)
 ***
+The **ProduceAll** node requires a couple of inputs. These inputs are similar to what the Kafka Actor requires. The best way to create these variables is to right-click the input nodes and select Promote to Variable. 
 
 The **KafkaProduceAll** function will use as input:
 * The object variable that holds the pointer to the Blueprint class we created in the previous section.
@@ -17,7 +18,7 @@ The **KafkaProduceAll** function will use as input:
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ProduceAll.PNG)
 
-The **ProduceAll** node requires a couple of inputs. These inputs are similar to what the Kafka Actor requires. The best way to create these variables is to right-click the input nodes and select Promote to Variable. Here is an example of invoking **ProduceAll* with a request structure. **(Click image to enlarge)**
+Here is an example of invoking **ProduceAll* with a request structure. **(Click image to enlarge)**
 
 [![a|1400x500,100% ](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ExampleProduceAllBlueprint.PNG)](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/ExampleProduceAllBlueprint.PNG?token=AAVw3_Q5B55RrOPfKQqtH7LnNcV_N6aMks5bFbLZwA%3D%3D)
 
