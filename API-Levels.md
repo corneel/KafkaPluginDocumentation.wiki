@@ -23,7 +23,6 @@ Configuration works by providing an Unreal TMap (Name, Value pairs) as one of th
 
 Just like the Librdkafka implementation, Topic configuration options are expected to be prefixed with the letters, "topic."The code will look for this prefix and strip it off before seeding the Topic object with the configuration options. See the specific API documentation for more detail. 
 
-
 #### Common Initialization
 When using any API, the first function should always be **MakeDriver**. 
 * **MakeDriver** will create a new driver object and pass that to the caller. 
@@ -33,19 +32,6 @@ When using any API, the first function should always be **MakeDriver**.
 When using functions from the KafkaBlueprint Blueprint Class, we also sometimes need an instance of the Kafka Blueprint to be created. The map blueprint does this as part of the BeginPlay event.
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/CommonInitialization.PNG)
-
-
-
-
-
-## Low-level API functions
-You can choose to use the low-level API functions. These functions allow parts of the consume or produce processes to be controlled. 
-
-#### Common Initialization
-When using the low-level API, the first function should always be **MakeDriver**. 
-* **MakeDriver** will create a new driver object and pass that to the caller. 
-* The object created by MakeDriver should first be cast to a UKafkaDriver. 
-* It makes sense to save the resulting UKafkaDriver object to a variable.
 
 
 
