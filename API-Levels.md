@@ -19,7 +19,14 @@ The easiest way to get started is to drag a Kafka Plugin Actor into the scene.
 This gives you a variety of configuration options. You will see a few configurations options on the Kafka actor:
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaActorRequest.PNG)
-![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaActorRequest2.PNG)
+
+Here is how you configure these options:
+1. Requests: A structure of requests that will be executed in order.
+Each request consists of:
+* Topic: This is the stream that Kafka will use to produce or consume messages.
+* Configuration: Kafka configuration.These are name/value pairs that are configured exactly like in Librdkafka ( https://github.com/edenhill/librdkafka/blob/master/CONFIGURATION.md )
+* Contents: Should contain the messages that you want to produce, or will contain the messages that you want to consume.
+
 
 ## High-level API
 The high-level API is for the Unreal developer that knows very little about Kafka and just want to produce (publish) a set (array) of messages to a specific topic, or consume (subscribe/read) all messages from a topic. All API's needed to achieve these two tasks are wrapped and exposed as two Blueprint functions - **KafkaProduceAll** and **KafkaConsumeAll**.
