@@ -4,7 +4,13 @@ Copyright (c) 2018
 * **[Error codes and their meanings](https://github.com/corneel/KafkaPluginDocumentation/wiki/Error-codes-and-meanings)**
 ***
 ## API Levels
-The plugin provides different levels of abstraction
+The plugin provides or facilitates different levels or methods of use. 
+
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/PluginResources.PNG)
+
+1. The KafkaPluginActor is a quick way to get introduced to Kafka processing. 
+2. The KafkaBlueprint class contains examples of how to implement various forms of Kafka access. 
+3. The Kafka plugin Blueprint API, will be documented here to some level of detail. However, it is worthwhile to review the code in the blueprint class to see how to use the API calls. 
 
 ## Configuration
 Configuration works by providing an Unreal TMap (Name, Value pairs) as one of the arguments into the functions. The format of configuration options remains the same. Global options follow the pattern as documented on the Librdkafka website: https://github.com/edenhill/librdkafka/blob/master/CONFIGURATION.md
