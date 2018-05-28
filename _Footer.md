@@ -1,1 +1,1 @@
-**[TOC](https://github.com/corneel/KafkaPluginDocumentation/wiki/_Sidebar)**
+**[Home](https://github.com/corneel/KafkaPluginDocumentation/wiki)**
