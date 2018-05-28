@@ -6,7 +6,7 @@ The high-level API is for the Unreal developer that knows very little about Kafk
 of the Blueprint class needs to be created. Refer to the following section that shows 
 how to do it:
 </pre>
-> [Configuration](https://github.com/corneel/KafkaPluginDocumentation/wiki/API-Levels#common-initialization)
+[Configuration](https://github.com/corneel/KafkaPluginDocumentation/wiki/API-Levels#common-initialization)
 ***
 
 The **KafkaProduceAll** function will use as input:
