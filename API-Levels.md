@@ -33,6 +33,9 @@ The Kafka actor makes all this easy by displaying it on the screen while it is r
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/TriggerKafkaActor.PNG)
 
+3. Repeat: Whether the actor should remain active and repeat the list of requests.
+4. Delay: Value in seconds to wait before repeating the requests (Minimum value 3 seconds).
+
 ## High-level API
 The high-level API is for the Unreal developer that knows very little about Kafka and just want to produce (publish) a set (array) of messages to a specific topic, or consume (subscribe/read) all messages from a topic. All API's needed to achieve these two tasks are wrapped and exposed as two Blueprint functions - **KafkaProduceAll** and **KafkaConsumeAll**.
 
