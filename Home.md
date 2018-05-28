@@ -1,4 +1,4 @@
-![https://github.com/corneel/KafkaPluginDocumentation/blob/master/Welcome.PNG](Welcome.PNG)
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/Welcome.PNG)
 Copyright (c) 2018
 
 ## Overview
