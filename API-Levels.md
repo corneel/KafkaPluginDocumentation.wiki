@@ -27,7 +27,7 @@ Each request consists of:
 * Configuration: Kafka configuration.These are name/value pairs that are configured exactly like in Librdkafka ( https://github.com/edenhill/librdkafka/blob/master/CONFIGURATION.md )
 If you don't have a contents for configuration a default configuration will be generated for you. The default configuration looks like this. Keep these values in mind when you set up Kafka, so that it will be easier to use the plugin.
 
-https://github.com/corneel/KafkaPluginDocumentation/blob/master/DefaultConfiguration.PNG
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/DefaultConfiguration.PNG)
 
 The plugin will merge your config with this config. So if you override one element it will still generate the other elements but will use the element you provided instead of the default value. 
 
