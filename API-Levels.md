@@ -55,7 +55,17 @@ Here is an easier way to visualize what a request looks like:
 4. Delay: Value in seconds to wait before repeating the requests (Minimum value 3 seconds).
 
 ## High-level API
-The high-level API is for the Unreal developer that knows very little about Kafka and just want to produce (publish) a set (array) of messages to a specific topic, or consume (subscribe/read) all messages from a topic. All API's needed to achieve these two tasks are wrapped and exposed as two Blueprint functions - **KafkaProduceAll** and **KafkaConsumeAll**.
+The high-level API is for the Unreal developer that knows very little about Kafka and just want to produce (publish) a set (array) of messages to a specific topic, or consume (subscribe/read) all messages from a topic. All API's needed to achieve these two tasks are wrapped and exposed as two Blueprint functions - **KafkaProduceAll** and **KafkaConsumeAll**. There are examples of blueprints in the provided map blueprint that will be shown below. 
+
+#### Common Initialization
+When using any API, the first function should always be **MakeDriver**. 
+* **MakeDriver** will create a new driver object and pass that to the caller. 
+* The object created by MakeDriver should first be cast to a UKafkaDriver. 
+* It makes sense to save the resulting UKafkaDriver object to a variable.
+
+When using functions from the KafkaBlueprint Blueprint Class, we also sometimes need an instance of the Kafka Blueprint to be created. The map blueprint does this as part of the BeginPlay event.
+
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/CommonInitialization.PNG)
 
 The **KafkaProduceAll** function will use as input:
 * The Topic name that we want to produce messages to.
