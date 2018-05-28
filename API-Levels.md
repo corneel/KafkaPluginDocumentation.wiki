@@ -1,6 +1,3 @@
-Copyright (c) 2018
-[[include:https://github.com/corneel/KafkaPluginDocumentation/wiki/TOC]]
-## API Levels
 The plugin provides or facilitates different levels or methods of use. 
 
 <img src="https://github.com/corneel/KafkaPluginDocumentation/blob/master/PluginResources.PNG" width="1400">
