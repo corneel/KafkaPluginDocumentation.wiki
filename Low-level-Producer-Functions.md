@@ -8,7 +8,6 @@ Copyright (c) 2018
 * **[Using the High-level API](https://github.com/corneel/KafkaPluginDocumentation/wiki/HighLevel)**
 * **[Using the Low-level API](https://github.com/corneel/KafkaPluginDocumentation/wiki/LowLevel)**
 ***
-#### Low-level Producer Functions
 To create a low-level producer the following steps should be taken:
 * Call the function **CreateKafkaProducer**. This function will use as input:
     - The Driver object we saved in the initialization steps. 
