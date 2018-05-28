@@ -7,7 +7,7 @@ The Unreal Engine Kafka Plugin is a product by Augmented Enterprise. It is avail
 At this stage he plugin has been tested with a Kafka broker running with ZooKeeper. Multiple brokers can also be used. 
 
 ## Contents
-* **[API Levels](https://github.com/corneel/KafkaPluginDocumentation/wiki/API-Levels)**
+* **[API or Usage Levels](https://github.com/corneel/KafkaPluginDocumentation/wiki/API-Levels)**
 * **[Error codes and their meanings](https://github.com/corneel/KafkaPluginDocumentation/wiki/Error-codes-and-meanings)**
 ***
 
