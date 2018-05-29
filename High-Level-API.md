@@ -18,7 +18,7 @@ The **KafkaProduceAll** function will use as input:
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ProduceAll.PNG)
 
-Here is an example of invoking **ProduceAll* with a request structure. **(Click image to enlarge)**
+Here is an example of invoking **ProduceAll* blueprint. **(Click image to enlarge)**
 
 [![a|1400x500,100% ](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ExampleProduceAllBlueprint.PNG)](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/ExampleProduceAllBlueprint.PNG?token=AAVw3_Q5B55RrOPfKQqtH7LnNcV_N6aMks5bFbLZwA%3D%3D)
 
@@ -26,3 +26,9 @@ The **KafkaConsumeAll** function will use as input:
 * The Topic name that we want to consume messages from.
 * The TMap object with the configuration options that we want to use.
 * The function will output a TMap of FString that will contain the message that was retrieved.
+
+Afterward, if the call was successful, the messages will be in the Contents array.
+
+Here is an example of invoking **ConsumeAll*blueprinte. **(Click image to enlarge)**
+
+[![a|1400x500,100% ](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ExampleConsumeAllBlueprint.PNG)](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ExampleConsumeAllBlueprint.PNG)
