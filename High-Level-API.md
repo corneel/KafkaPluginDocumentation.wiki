@@ -31,6 +31,4 @@ Afterward, if the call was successful, the messages will be in the Contents arra
 
 Here is an example of invoking **ConsumeAll** blueprint. **(Click image to enlarge)**
 
-![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ExampleConsumeAllBlueprint.PNG)
-
-[![a|1400x500,100% ](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ExampleConsumeAllBlueprint.PNG)](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ExampleConsumeAllBlueprint.PNG)
+[![a|1400x500,100% ](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/ExampleConsumeAllBlueprint.PNG?token=AAVw3yAUZHmZo8KHg0NuuTdoOLgzCEC_ks5bFdgqwA%3D%3D)](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ExampleConsumeAllBlueprint.PNG)
