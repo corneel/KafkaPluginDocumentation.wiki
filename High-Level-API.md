@@ -29,6 +29,6 @@ The **KafkaConsumeAll** function will use as input:
 
 Afterward, if the call was successful, the messages will be in the Contents array.
 
-Here is an example of invoking **ConsumeAll*blueprinte. **(Click image to enlarge)**
+Here is an example of invoking **ConsumeAll** blueprint. **(Click image to enlarge)**
 
 [![a|1400x500,100% ](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ExampleConsumeAllBlueprint.PNG)](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ExampleConsumeAllBlueprint.PNG)
