@@ -5,7 +5,7 @@ Here below are the various components of the blueprint class. Contained in the f
 [![a|1400x500,100% ](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ProduceBlueprint.PNG)](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/ProduceBlueprint.PNG?token=AAVw37G5XTgaCm2NvcbkZhRhvc5ye43Qks5bFzoCwA%3D%3D)
 
 2. The collection of Consume nodes.
-![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ConsumeBlueprint.PNG)
+[![a|1400x500,100% ](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/ConsumeBlueprint.PNG)](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/ConsumeBlueprint.PNG?token=AAVw34TmPGZJWo_1GeX1OSzupzBPzS39ks5bFzp9wA%3D%3D)
 
 3. The ProduceAll call.
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/BlueprintClassProduceAll.PNG)
