@@ -31,4 +31,33 @@ When this type of produce messages is used, an event will be spawned for every m
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ProduceEvent.PNG)
 
-** Low-level API Consumer **
+**Low-level API Consumer**
+To create a low-level consumer the following steps should be taken:
+* Call the function **CreateKafkaConsumer**. This function will use as input:
+    - The Driver object we saved in the initialization steps. 
+    - The Map object with the configuration options that we want to use. 
+
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/CreateConsumer.PNG)
+
+* Call the function **CreateKafkaConsumerTopic**. The function will use as input:
+    - The Driver object we saved in the initialization steps. 
+    - The Topic name that we want to produce messages to.
+    - The Map object with the configuration options that we want to use.
+( This is the same configuration object that we used to create the consumer)
+
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/CreateConsumerTopic.PNG)
+
+* Next we can use one of two functions - **KafkaConsumeMessage** or **KafkaConsumeMessages**. Both functions will take as input:
+    - The Driver object we saved in the initialization steps. 
+* The **KafkaConsumeMessage** function will provide as output a String that should contain the contents of the message that was consumed.
+* The **KafkaConsumerMessages** function will provide as output an Array of Strings that should contain the contents of the messages that were consumed.
+
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ConsumeMessages.PNG)
+
+It is also possible to consume messages with events. The consume-with-events node is shown below.
+
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ConsumeMessagesWithEvents.PNG)
+
+When this type of consume messages is used, an event will be spawned for every message that is consumed. The event node is shown below.
+
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ConsumeEvent.PNG)
