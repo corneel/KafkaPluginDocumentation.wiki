@@ -1,6 +1,6 @@
 The two main functions that can be performed with the plugin, is to produce or consume messages from Kafka. The next section will describe how to produce messages using the low-level API. 
 
-** Low-level API Producer **
+**Low-level API Producer**
 To create a low-level producer the following steps should be taken:
 * Call the function **CreateKafkaProducer**. This function will use as input:
     - The Driver object we saved in the initialization steps. 
@@ -18,8 +18,8 @@ To create a low-level producer the following steps should be taken:
 
 * Next we can use one of two functions - **KafkaProduceMessage** or **KafkaProduceMessages**. Both functions will take as input:
     - The Driver object we saved in the initialization steps. 
-* The **KafkaProduceMessage** function will take as input an FString that should contain the contents of the message we want to produce.
-* The **KafkaProduceMessages** function will take as input an TArray of FStrings that should contain the contents of the messages we want to produce.
+* The **KafkaProduceMessage** function will take as input an String that should contain the contents of the message we want to produce.
+* The **KafkaProduceMessages** function will take as input an Array of Strings that should contain the contents of the messages we want to produce.
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ProduceMessages.PNG)
 
