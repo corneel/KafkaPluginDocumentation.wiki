@@ -18,7 +18,7 @@ The **KafkaProduceAll** function will use as input:
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ProduceAll.PNG)
 
-Here is an example of invoking **ProduceAll* blueprint. **(Click image to enlarge)**
+Here is an example of invoking **ProduceAll** blueprint. **(Click image to enlarge)**
 
 [![a|1400x500,100% ](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ExampleProduceAllBlueprint.PNG)](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/ExampleProduceAllBlueprint.PNG?token=AAVw3_Q5B55RrOPfKQqtH7LnNcV_N6aMks5bFbLZwA%3D%3D)
 
