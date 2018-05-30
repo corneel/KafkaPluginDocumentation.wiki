@@ -15,7 +15,7 @@ Here below are the various components of the blueprint class. Contained in the f
 
 Contained in the event graph:
 5. The produce event triggered when the ProduceWithEvents node is used. 
-![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ProduceEvent.PNG)
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/BlueprintClassProduceEvent.PNG)
 
 6. The consume event triggered when the ConsumeWithEvents node is used.
-![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ConsumeEvent.PNG)
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/BlueprintClassConsumeEvent.PNG)
