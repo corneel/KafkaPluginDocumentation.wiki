@@ -2,13 +2,12 @@ The blueprint class can be used in many ways. The most important is as example o
 
 Here below are the various components of the blueprint class. Contained in the function **DoKafkaFunctions**:
 1. The collection of Produce nodes.
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ProduceBlueprint.PNG)
 
 [![a|1400x500,100% ](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ExampleConsumeAllBlueprint.PNG)](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/ExampleConsumeAllBlueprint.PNG?token=AAVw3yAUZHmZo8KHg0NuuTdoOLgzCEC_ks5bFdgqwA%3D%3D)
 
-[![a|1400x500,100% ](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/ProduceBlueprint.PNG)](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/ProduceBlueprint.PNG?token=AAVw30L2C_RGT2CwiAY2Wu1HAOo-Kx2bks5bFzdzwA%3D%3D)
-
 2. The collection of Consume nodes.
-[![a|1400x500,100% ](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/ConsumeBlueprint.PNG)](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/ConsumeBlueprint.PNG?token=AAVw3y6W9pR3ezAb2-JckMAzVgNBjOwtks5bFzd2wA%3D%3D)
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ConsumeBlueprint.PNG)
 
 3. The ProduceAll call.
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/BlueprintClassProduceAll.PNG)
