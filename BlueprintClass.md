@@ -15,7 +15,7 @@ Here below are the various components of the blueprint class. Contained in the f
 
 Contained in the event graph:
 5. The produce event triggered when the ProduceWithEvents node is used. (Click to enlarge)
-[![a|1400x500,100% ](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/BlueprintClassProduceEvent.PNG)](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/BlueprintClassProduceEvent.PNG?token=AAVw3-TsY7b1oDwdT5m3zelSQDRApCWFks5bFzd-wA%3D%3D)
+[![a|1400x500,100% ](https://github.com/corneel/KafkaPluginDocumentation/blob/master/BlueprintClassProduceEvent.PNG)](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/BlueprintClassProduceEvent.PNG?token=AAVw3-TsY7b1oDwdT5m3zelSQDRApCWFks5bFzd-wA%3D%3D)
 
 6. The consume event triggered when the ConsumeWithEvents node is used. (Click to enlarge)
-[![a|1400x500,100% ](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/BlueprintClassConsumeEvent.PNG)](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/BlueprintClassConsumeEvent.PNG?token=AAVw39DRG1hVlfvBnN1aXswYJKtxSx8wks5bFzeAwA%3D%3D)
+[![a|1400x500,100% ](https://github.com/corneel/KafkaPluginDocumentation/blob/master/BlueprintClassConsumeEvent.PNG)](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/BlueprintClassConsumeEvent.PNG?token=AAVw39DRG1hVlfvBnN1aXswYJKtxSx8wks5bFzeAwA%3D%3D)
