@@ -1,5 +1,5 @@
 Copyright (c) 2018
-* **[Home](https://github.com/corneel/KafkaPluginDocumentation/wiki/Unreal-Engine-Kafka-Plugin-Wiki)**
+* **[Home](https://github.com/corneel/KafkaPluginDocumentation/wiki)**
 * **[Error codes and their meanings](https://github.com/corneel/KafkaPluginDocumentation/wiki/Error-codes-and-meanings)**
 * **[Usage Levels](https://github.com/corneel/KafkaPluginDocumentation/wiki/API-Levels)**
   * **[Using the Plugin Actor](https://github.com/corneel/KafkaPluginDocumentation/wiki/Kafka-Plugin-Actor)**
