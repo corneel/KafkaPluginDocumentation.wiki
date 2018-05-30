@@ -1,6 +1,6 @@
 The two main functions that can be performed with the plugin, is to produce or consume messages from Kafka. The next section will describe how to produce messages using the low-level API. 
 
-**Low-level API Producer**
+## Low-level API Producer
 To create a low-level producer the following steps should be taken:
 * Call the function **CreateKafkaProducer**. This function will use as input:
     - The Driver object we saved in the initialization steps. 
@@ -31,7 +31,7 @@ When this type of produce messages is used, an event will be spawned for every m
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ProduceEvent.PNG)
 
-**Low-level API Consumer**
+## Low-level API Consumer
 To create a low-level consumer the following steps should be taken:
 * Call the function **CreateKafkaConsumer**. This function will use as input:
     - The Driver object we saved in the initialization steps. 
