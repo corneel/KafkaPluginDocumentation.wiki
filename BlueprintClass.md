@@ -2,9 +2,7 @@ The blueprint class can be used in many ways. The most important is as example o
 
 Here below are the various components of the blueprint class. Contained in the function **DoKafkaFunctions**:
 1. The collection of Produce nodes.
-![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ProduceBlueprint.PNG)
-
-[![a|1400x500,100% ]((https://github.com/corneel/KafkaPluginDocumentation/blob/master/ProduceBlueprint.PNG)](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/ProduceBlueprint.PNG?token=AAVw37G5XTgaCm2NvcbkZhRhvc5ye43Qks5bFzoCwA%3D%3D)
+[![a|1400x500,100% ](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ProduceBlueprint.PNG)](https://raw.githubusercontent.com/corneel/KafkaPluginDocumentation/master/ProduceBlueprint.PNG?token=AAVw37G5XTgaCm2NvcbkZhRhvc5ye43Qks5bFzoCwA%3D%3D)
 
 2. The collection of Consume nodes.
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ConsumeBlueprint.PNG)
