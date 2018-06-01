@@ -11,6 +11,12 @@ From the [Kafka](https://kafka.apache.org/) website - "_Kafka® is used for buil
 
 Clients read or write to streams by identifying the stream by topic. Clients also reside in one or more partitions and are grouped into consumer groups. Clients that create messages on a topic/stream are called producers and clients that access or subscribe to topics are called consumers. For more detail, refer to the Kafka website. 
 
+### Plugin Features
+* Provides access to Kafka streaming platform.
+* Provides an actor that can be used to access Kafka without coding.
+* Provides a blueprint class that can be used in any component.
+* Provides blueprint accessible wrapping of the C++ functions that access Kafka.
+
 ### What the Kafka Plugin is and isn't
 * The plugin wraps **some** of the Librdkafka API's. 
 * The focus in this version is on the streaming API. It does not implement messaging.
