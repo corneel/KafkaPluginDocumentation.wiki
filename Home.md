@@ -1,5 +1,9 @@
 
-![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/OpeningScene.mp4)
+<!-- blank line -->
+<figure class="video_container">
+  <iframe src="https://youtu.be/kDqugX41WZI" frameborder="0" allowfullscreen="true"> </iframe>
+</figure>
+<!-- blank line -->
 
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaPluginActors.PNG)
