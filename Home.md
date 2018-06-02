@@ -1,5 +1,5 @@
 
-<!-- blank line -->
+`<!-- blank line -->
 <figure class="video_container">
   <iframe src="https://github.com/corneel/KafkaPluginDocumentation/blob/master/OpeningScene.mp4" frameborder="0" allowfullscreen="true"> </iframe>
 </figure>
@@ -11,7 +11,7 @@
     <source src="https://github.com/corneel/KafkaPluginDocumentation/blob/master/OpeningScene.mp4" type="video/mp4">
   </video>
 </figure>
-<!-- blank line -->
+<!-- blank line -->`
 
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaPluginActors.PNG)
