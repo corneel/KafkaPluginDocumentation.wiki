@@ -1,4 +1,18 @@
-<video src="KafkaPlugin%20(64-bit%2C%20PCD3D_SM5)%20%206_2_2018%206_17_26%20PM.mp4" width="320" height="200" controls preload></video>
+
+<!-- blank line -->
+<figure class="video_container">
+  <iframe src="https://github.com/corneel/KafkaPluginDocumentation/blob/master/OpeningScene.mp4" frameborder="0" allowfullscreen="true"> </iframe>
+</figure>
+<!-- blank line -->
+
+<!-- blank line -->
+<figure class="video_container">
+  <video controls="true" allowfullscreen="true" poster="https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaPluginActors.PNG">
+    <source src="https://github.com/corneel/KafkaPluginDocumentation/blob/master/OpeningScene.mp4" type="video/mp4">
+  </video>
+</figure>
+<!-- blank line -->
+
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaPluginActors.PNG)
 Copyright (c) 2018
