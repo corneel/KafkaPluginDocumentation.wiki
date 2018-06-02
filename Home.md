@@ -1,3 +1,5 @@
+[![Kafka Actors](https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaPluginActors.PNG)](http://www.youtube.com/watch?v=kDqugX41WZI "Kafka Actors")
+
 [![Kafka Actors](http://img.youtube.com/vi/kDqugX41WZI/0.jpg)](http://www.youtube.com/watch?v=kDqugX41WZI "Kafka Actors")
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaPluginActors.PNG)
