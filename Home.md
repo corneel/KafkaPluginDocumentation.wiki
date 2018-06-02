@@ -1,8 +1,4 @@
-
-
-  <iframe src="https://youtu.be/kDqugX41WZI" frameborder="0" allowfullscreen="true"> </iframe>
-
-
+[![Kafka Actors](http://img.youtube.com/vi/kDqugX41WZI/0.jpg)](http://www.youtube.com/watch?v=kDqugX41WZI "Kafka Actors")
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaPluginActors.PNG)
 Copyright (c) 2018
