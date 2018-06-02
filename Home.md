@@ -1,3 +1,5 @@
+<video src="https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaPlugin%20(64-bit%2C%20PCD3D_SM5)%20%206_2_2018%206_17_26%20PM.mp4" width="320" height="200" controls preload></video>
+
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaPluginActors.PNG)
 Copyright (c) 2018
 
