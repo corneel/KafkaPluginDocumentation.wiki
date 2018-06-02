@@ -1,17 +1,5 @@
 
-`<!-- blank line -->
-<figure class="video_container">
-  <iframe src="https://github.com/corneel/KafkaPluginDocumentation/blob/master/OpeningScene.mp4" frameborder="0" allowfullscreen="true"> </iframe>
-</figure>
-<!-- blank line -->
-
-<!-- blank line -->
-<figure class="video_container">
-  <video controls="true" allowfullscreen="true" poster="https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaPluginActors.PNG">
-    <source src="https://github.com/corneel/KafkaPluginDocumentation/blob/master/OpeningScene.mp4" type="video/mp4">
-  </video>
-</figure>
-<!-- blank line -->`
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/OpeningScene.mp4)
 
 
 ![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaPluginActors.PNG)
