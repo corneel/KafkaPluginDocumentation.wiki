@@ -1,4 +1,4 @@
-![Alt Text](https://gifs.com/gif/unreal-kafka-plugin-nrWk9P)
+![Alt Text](https://gph.is/2JmFAjw)
 
 ---------------
 
