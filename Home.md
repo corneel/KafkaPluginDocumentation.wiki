@@ -1,5 +1,7 @@
 ![](https://gifs.com/gif/unreal-kafka-plugin-nrWk9P)
 
+![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+
 ---------------
 
 [![Kafka Actors](http://img.youtube.com/vi/kDqugX41WZI/0.jpg)](http://www.youtube.com/watch?v=kDqugX41WZI "Kafka Actors")
