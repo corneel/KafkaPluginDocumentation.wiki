@@ -1,5 +1,3 @@
-![Alt Text](https://media.giphy.com/media/5vYpNvPgtDQRkuR4Xb/giphy.gif)
-
 <img src="https://media.giphy.com/media/5vYpNvPgtDQRkuR4Xb/giphy.gif" width="1200">
 
 Copyright (c) 2018
