@@ -1,6 +1,4 @@
-![](https://gifs.com/gif/unreal-kafka-plugin-nrWk9P)
-
-![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+![Alt Text](https://gifs.com/gif/unreal-kafka-plugin-nrWk9P)
 
 ---------------
 
