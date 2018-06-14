@@ -4,7 +4,7 @@ The easiest way to get started is to drag a Kafka Plugin Actor into the scene.
 
 This gives you a variety of configuration options. You will see a few configurations options on the Kafka actor:
 
-![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/KafkaActorRequest.PNG)
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/DefaultConfiguration.PNG)
 
 Here is how you configure these options:
 1. Requests: A structure of requests that will be executed in order.
@@ -12,8 +12,6 @@ Each request consists of:
 * Topic: This is the stream that Kafka will use to produce or consume messages.
 * Configuration: Kafka configuration.These are name/value pairs that are configured exactly like in Librdkafka ( https://github.com/edenhill/librdkafka/blob/master/CONFIGURATION.md )
 If you don't have a contents for configuration a default configuration will be generated for you. The default configuration looks like this. Keep these values in mind when you set up Kafka, so that it will be easier to use the plugin.
-
-![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/DefaultConfiguration.PNG)
 
 The plugin will merge your config with this config. So if you override one element it will still generate the other elements but will use the element you provided instead of the default value. There is one very common parameter called topic.auto.offset.reset. It is common for consumers to read a topic once with this parameter set at the value of "earliest". This will return all the records that have been written to the topic. The other possible value is "latest". Typically, consumers would want to use that after the first interaction, in order to only read the records they have not read before. Because this is a very common pattern, a shortcut has been built into the config of the Kafka plugin actor. The option is "Read All Records". The recommendation is to tick this value as true, run the actor once and then set it off, to only return the latest records after that. 
 
