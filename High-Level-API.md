@@ -16,7 +16,7 @@ The **KafkaProduceAll** function will use as input:
 * An TArray of FStrings that should contain the contents of the messages we want to produce.
 * The TMap object with the configuration options that we want to use. 
 
-![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ProduceAll.PNG)
+![](https://github.com/corneel/KafkaPluginDocumentation/blob/master/ProduceAll1.PNG)
 
 Here is an example of invoking **ProduceAll** blueprint. **(Click image to enlarge)**
 
