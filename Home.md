@@ -1,9 +1,9 @@
 <img src="https://media.giphy.com/media/5vYpNvPgtDQRkuR4Xb/giphy.gif" width="1200">
 
-Copyright (c) 2018
+Copyright (c) 2019
 
-Please note, that you have to complete the installation steps of the VoiceAttack product before using this plugin.
-([https://voiceattack.com/VoiceAttackHelp.pdf))
+Please note, that you have to complete the QuickStart steps of the Kafka installation before installing this plugin.
+([https://kafka.apache.org/quickstart](https://kafka.apache.org/quickstart))
 
 ## Overview
 The Unreal Engine Kafka Plugin is a product by Augmented Enterprise. It provides native access to the Kafka streaming platform for Unreal users.  It is available on the Unreal Engine Marketplace. The plugin makes use of the [Librdkafka](https://github.com/edenhill/librdkafka) C/C++ library provided by [Magnus Edenhill](https://github.com/edenhill). However, it is not just a simple wrapper but a product that can be used for serious messaging work in Unreal engine. To that end the plugin provides various layers of abstraction that will fit just about any messaging requirement in a gaming scenario. 
