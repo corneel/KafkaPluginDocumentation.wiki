@@ -1,6 +1,4 @@
-<img src="https://media.giphy.com/media/5vYpNvPgtDQRkuR4Xb/giphy.gif" width="1200">
-
-Copyright (c) 2019
+Copyright (c) 2020
 
 Please note, that you have to complete the QuickStart steps of the Kafka installation before installing this plugin.
 ([https://kafka.apache.org/quickstart](https://kafka.apache.org/quickstart))
